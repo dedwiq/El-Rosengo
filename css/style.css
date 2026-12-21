@@ -222,8 +222,9 @@ button { font-family: inherit; }
 }
 .hero-arch img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: auto; }
 .hero-sprite {
-  position: absolute; left: -2%; bottom: -32px; z-index: 3; width: clamp(140px, 21vw, 236px); height: auto;
-  filter: drop-shadow(8px 10px 0 rgba(22, 8, 36, .45));
+  position: absolute; left: -2%; bottom: -28px; z-index: 3; width: clamp(110px, 16.4vw, 185px); height: auto;
+  image-rendering: pixelated;
+  filter: drop-shadow(7px 9px 0 rgba(22, 8, 36, .45));
   animation: float 5s ease-in-out infinite;
 }
 @keyframes float { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-12px) rotate(1.5deg); } }
@@ -435,7 +436,7 @@ button { font-family: inherit; }
     #0d061d;
   border: 2px dashed rgba(201, 166, 255, .4); border-radius: 12px;
 }
-.antigo-palco img { height: 100%; width: auto; image-rendering: pixelated; filter: grayscale(.2) brightness(.92); opacity: .88; }
+.antigo-palco img { height: 100%; width: auto; image-rendering: pixelated; border-radius: 5px; filter: brightness(.96) saturate(.95); opacity: .92; }
 .antigo-selo {
   display: inline-block; margin-bottom: 5px; padding: 2px 9px;
   font-family: var(--font-pixel); font-weight: 700; font-size: .62rem; letter-spacing: .12em; text-transform: uppercase;
@@ -1029,7 +1030,7 @@ button { font-family: inherit; }
   .hero-copy { max-width: 640px; }
   .hero-art { min-height: 0; padding: 10px 0 26px; }
   .hero-arch { width: min(72vw, 400px); }
-  .hero-sprite { left: 4%; bottom: -6px; width: clamp(130px, 24vw, 200px); }
+  .hero-sprite { left: 4%; bottom: -6px; width: clamp(102px, 18.8vw, 157px); }
   .sticker-1 { left: 2%; }
   .sticker-2 { right: 2%; }
   .grid-2 { grid-template-columns: 1fr; gap: 44px; }
@@ -1075,7 +1076,7 @@ button { font-family: inherit; }
   .btn { padding: 13px 19px; font-size: .9rem; }
   .hero-facts { gap: 12px 22px; }
   .hero-arch { width: min(78vw, 340px); }
-  .hero-sprite { left: 1%; width: 128px; bottom: -14px; }
+  .hero-sprite { left: 1%; width: 100px; bottom: -10px; }
   .speech { top: 0; right: 0; font-size: .78rem; padding: 10px 13px; }
   .sticker { font-size: .68rem; padding: 6px 10px; }
   .sticker-1 { top: 7%; left: 0; }
