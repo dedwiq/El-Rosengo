@@ -12,6 +12,7 @@ Site estático em homenagem a **El Rosengo**, criatura rosa do universo da Confr
 - **Personalidade** — enigmático, aventureiro, espirituoso, companheiro e fã do Serjão dos Espetos.
 - **O boné dimensional** — o artefato que abre uma dimensão alternativa (com botão interativo).
 - **A Jornada do Boné Perdido** — a história *El Rosengo & o Acerolito Falho* em quatro passos.
+- **Rádio do Rosengo** — jukebox com as três músicas oficiais do Suno: ligar/desligar, trocar de faixa, anterior/próxima e dock fixo; o player é o embed oficial do Suno (sem hospedar arquivos de áudio).
 - **Relações** — Acerolito Falho/Regenerado, RataBrumga, Serjão dos Espetos, Confraria do Clubex e Acerolitos.
 - **Mistérios** — as perguntas que seguem sem resposta.
 - **Galeria** — ilustrações e registros visuais com lightbox.
@@ -21,8 +22,8 @@ Site estático em homenagem a **El Rosengo**, criatura rosa do universo da Confr
 ```
 index.html        página única
 css/style.css     estilos (tema rosa/dourado, responsivo)
-js/main.js        menu, revelação ao rolar, grito com som, boné dimensional, mistérios e galeria
-assets/           imagens otimizadas, favicon e imagem de compartilhamento
+js/main.js        menu, revelação ao rolar, grito com som, boné dimensional, mistérios, galeria e rádio Suno
+assets/           imagens otimizadas (inclui as capas das 3 faixas), favicon e imagem de compartilhamento
 ```
 
 Sem build, sem dependências: é só abrir `index.html` ou publicar em qualquer hospedagem estática (GitHub Pages, Netlify, etc.).
@@ -32,6 +33,14 @@ Sem build, sem dependências: é só abrir `index.html` ou publicar em qualquer 
 O site é publicado automaticamente pelo **GitHub Pages** a partir da branch `main`:
 
 https://dedwiq.github.io/El-Rosengo/
+
+## Rádio do Rosengo
+
+As três faixas são criações de dedwiq (Gustavo) no Suno e tocam pelo **embed oficial** (`https://suno.com/embed/<id>`). Nenhum arquivo de áudio é hospedado neste repositório — o som só é carregado quando o visitante liga o rádio, e os controles de play/pause e progresso ficam no player do Suno.
+
+1. [Quem é El Rosengo Gajo?](https://suno.com/song/e00d406b-9e05-4157-8241-e204c54daac3) — ranchera folk mexicana (4:35)
+2. [EL ROSENGO — O Peso de Existir](https://suno.com/song/991d8d9d-8a63-492d-99e0-96586a1b422f) — balada pop clássica (5:13)
+3. [El Rosengo e Acerolito e o Boné Perdido](https://suno.com/song/4963417d-1804-42e5-ae24-cb1918743405) — mariachi cinematográfico (7:06)
 
 ## Créditos
 

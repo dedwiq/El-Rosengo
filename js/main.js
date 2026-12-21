@@ -245,4 +245,127 @@
       }
     });
   }
+
+  /* ---------- Rádio do Rosengo (player oficial do Suno) ---------- */
+  const radioTracks = [
+    { id: 'e00d406b-9e05-4157-8241-e204c54daac3', title: 'Quem é El Rosengo Gajo?', genre: 'Ranchera folk mexicana', length: '4:35', cover: 'assets/trilha-quem-e.jpg' },
+    { id: '991d8d9d-8a63-492d-99e0-96586a1b422f', title: 'EL ROSENGO — O Peso de Existir', genre: 'Balada pop clássica', length: '5:13', cover: 'assets/trilha-peso-existir.jpg' },
+    { id: '4963417d-1804-42e5-ae24-cb1918743405', title: 'El Rosengo e Acerolito e o Boné Perdido', genre: 'Mariachi cinematográfico', length: '7:06', cover: 'assets/trilha-bone-perdido.jpg' }
+  ];
+  const radio = { track: 0, on: false };
+  const trilhaSec = document.getElementById('trilha');
+  const jukebox = document.getElementById('jukebox');
+  const radioDock = document.getElementById('radioDock');
+  const deckFrame = document.getElementById('deckFrame');
+  const deckOff = document.getElementById('deckOff');
+  const radioStatus = document.getElementById('radioStatus');
+  const deckCover = document.getElementById('deckCover');
+  const deckLabel = document.getElementById('deckLabel');
+  const deckTitle = document.getElementById('deckTitle');
+  const deckSub = document.getElementById('deckSub');
+  const dockCover = document.getElementById('dockCover');
+  const dockTitle = document.getElementById('dockTitle');
+  const radioToggles = [...document.querySelectorAll('[data-radio-toggle]')];
+  const trackPicks = [...document.querySelectorAll('[data-track-pick]')];
+  const trackCards = [...document.querySelectorAll('[data-track-card]')];
+
+  if (jukebox && deckFrame && radioTracks.length) {
+    try {
+      const saved = parseInt(window.localStorage.getItem('rosengo:faixa'), 10);
+      if (Number.isInteger(saved) && saved >= 0 && saved < radioTracks.length) radio.track = saved;
+    } catch (err) { /* armazenamento indisponível */ }
+
+    const embedUrl = (t) => 'https://suno.com/embed/' + t.id + '?autoplay=1';
+
+    const loadFrame = (force) => {
+      const t = radioTracks[radio.track];
+      const url = embedUrl(t);
+      let frame = deckFrame.querySelector('iframe');
+      if (!frame) {
+        frame = document.createElement('iframe');
+        frame.className = 'suno-frame';
+        frame.setAttribute('allow', 'autoplay; encrypted-media; fullscreen');
+        frame.setAttribute('allowfullscreen', '');
+        frame.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+        deckFrame.appendChild(frame);
+      }
+      frame.title = 'Player oficial do Suno — ' + t.title;
+      if (force || frame.dataset.src !== url) {
+        frame.dataset.src = url;
+        frame.src = url;
+      }
+    };
+
+    const removeFrame = () => {
+      const frame = deckFrame.querySelector('iframe');
+      if (!frame) return;
+      frame.src = 'about:blank';
+      frame.remove();
+    };
+
+    const renderRadio = () => {
+      const t = radioTracks[radio.track];
+      const on = radio.on;
+
+      if (trilhaSec) trilhaSec.classList.toggle('radio-on', on);
+      if (radioDock) radioDock.classList.toggle('radio-on', on);
+      jukebox.dataset.state = on ? 'on' : 'off';
+
+      deckFrame.hidden = !on;
+      if (deckOff) deckOff.hidden = on;
+
+      if (radioStatus) {
+        radioStatus.textContent = on
+          ? 'No ar: ' + t.title + ' — player oficial do Suno.'
+          : 'Som desligado — o player oficial do Suno carrega aqui quando você liga.';
+      }
+      if (deckCover) deckCover.src = t.cover;
+      if (deckLabel) deckLabel.textContent = on ? 'Tocando agora' : 'Faixa selecionada';
+      if (deckTitle) deckTitle.textContent = t.title;
+      if (deckSub) deckSub.textContent = t.genre + ' · ' + t.length;
+      if (dockCover) dockCover.src = t.cover;
+      if (dockTitle) dockTitle.textContent = t.title;
+
+      radioToggles.forEach((btn) => {
+        const label = on ? btn.dataset.labelOn : btn.dataset.labelOff;
+        btn.setAttribute('aria-pressed', String(on));
+        btn.setAttribute('aria-label', on ? 'Desligar som' : 'Ligar som');
+        const text = btn.querySelector('.toggle-label');
+        if (text && label) text.textContent = label;
+      });
+
+      trackCards.forEach((card, i) => {
+        const active = i === radio.track;
+        card.classList.toggle('is-active', active);
+        card.classList.toggle('is-playing', active && on);
+        const pick = card.querySelector('[data-track-pick]');
+        if (pick) pick.setAttribute('aria-pressed', String(active));
+        const state = card.querySelector('[data-track-state]');
+        if (state) state.textContent = active ? (on ? '♪ Tocando agora' : 'Selecionada') : 'Tocar faixa';
+      });
+    };
+
+    const selectTrack = (index, play, force) => {
+      radio.track = ((index % radioTracks.length) + radioTracks.length) % radioTracks.length;
+      try { window.localStorage.setItem('rosengo:faixa', String(radio.track)); } catch (err) { /* ok */ }
+      if (play) radio.on = true;
+      if (radio.on) loadFrame(Boolean(force));
+      renderRadio();
+    };
+
+    radioToggles.forEach((btn) => btn.addEventListener('click', () => {
+      if (radio.on) {
+        radio.on = false;
+        removeFrame();
+        renderRadio();
+      } else {
+        selectTrack(radio.track, true, false);
+      }
+    }));
+    document.querySelectorAll('[data-radio-prev]').forEach((btn) => btn.addEventListener('click', () => selectTrack(radio.track - 1, radio.on, false)));
+    document.querySelectorAll('[data-radio-next]').forEach((btn) => btn.addEventListener('click', () => selectTrack(radio.track + 1, radio.on, false)));
+    trackPicks.forEach((btn) => btn.addEventListener('click', () => selectTrack(Number(btn.dataset.trackPick), true, true)));
+
+    renderRadio();
+  }
 })();

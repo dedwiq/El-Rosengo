@@ -69,6 +69,7 @@
       <a href="#moradia">Matagalé</a>
       <a href="#bone">O boné</a>
       <a href="#jornada">A Jornada</a>
+      <a href="#trilha">Rádio</a>
       <a href="#relacoes">Relações</a>
       <a href="#misterios">Mistérios</a>
       <a href="#galeria">Galeria</a>
@@ -380,6 +381,113 @@
       </div>
     </section>
 
+    <!-- ============ TRILHA SONORA ============ -->
+    <section class="section trilha" id="trilha" aria-labelledby="trilha-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Trilha sonora · Suno</p>
+          <h2 class="sec-title" id="trilha-title">As músicas do Rosengo, <em>no volume que a lenda merece.</em></h2>
+          <p class="sec-lead">Três faixas sobre El Rosengo: uma ranchera pra se apresentar, uma balada pra pensar na vida e um mariachi cinematográfico pra contar a Jornada do Boné Perdido. Escolha a faixa, ligue o som e deixe tocando.</p>
+        </header>
+
+        <div class="jukebox reveal" id="jukebox" data-state="off">
+          <div class="jukebox-head">
+            <p class="jukebox-brand"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Rádio Rosengo</p>
+            <p class="jukebox-status" id="radioStatus" role="status" aria-live="polite">Som desligado — o player oficial do Suno carrega aqui quando você liga.</p>
+          </div>
+
+          <div class="jukebox-deck">
+            <div class="deck-now">
+              <span class="deck-disc" aria-hidden="true"><img id="deckCover" src="assets/trilha-quem-e.jpg" width="600" height="600" alt=""></span>
+              <div class="deck-meta">
+                <span class="deck-label" id="deckLabel">Faixa selecionada</span>
+                <strong class="deck-title" id="deckTitle">Quem é El Rosengo Gajo?</strong>
+                <span class="deck-sub" id="deckSub">Ranchera folk mexicana · 4:35</span>
+              </div>
+            </div>
+            <div class="deck-controls">
+              <button class="deck-skip" type="button" data-radio-prev aria-label="Faixa anterior">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6 5h2.4v14H6zM20 5v14L9.4 12z"/></svg>
+              </button>
+              <button class="btn btn-radio" type="button" data-radio-toggle data-label-off="Ligar som" data-label-on="Desligar som" aria-pressed="false" aria-label="Ligar som">
+                <span class="toggle-ico" aria-hidden="true"></span><span class="toggle-label">Ligar som</span>
+              </button>
+              <button class="deck-skip" type="button" data-radio-next aria-label="Próxima faixa">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M15.6 5H18v14h-2.4zM4 5l10.6 7L4 19z"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="deck-frame" id="deckFrame" hidden></div>
+          <div class="deck-off" id="deckOff">
+            <span class="deck-off-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 3v8M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></span>
+            <p><strong>Jukebox desligado.</strong> Aperte <em>Ligar som</em> para carregar o player oficial do Suno aqui — sem sair do site e sem precisar de cadastro.</p>
+          </div>
+        </div>
+
+        <div class="track-grid">
+          <article class="track-card reveal" data-track-card="0">
+            <button class="track-pick" type="button" data-track-pick="0" aria-pressed="false">
+              <span class="track-cover">
+                <img src="assets/trilha-quem-e.jpg" width="600" height="600" alt="Capa da música Quem é El Rosengo Gajo?: El Rosengo rosa de boné azul, sobre um fundo rosa e preto." loading="lazy">
+                <span class="track-play" aria-hidden="true"></span>
+              </span>
+              <span class="track-body">
+                <span class="track-kicker">Faixa 01 <span aria-hidden="true">·</span> 4:35</span>
+                <span class="track-title">Quem é El Rosengo Gajo?</span>
+                <span class="track-genre">Ranchera folk mexicana</span>
+                <span class="track-desc">Um retrato em forma de música: quem é, de onde veio e por que o mistério insiste em atender pelo nome de El Rosengo.</span>
+              </span>
+            </button>
+            <div class="track-foot">
+              <span class="track-state" data-track-state="0">Tocar faixa</span>
+              <a class="track-suno" href="https://suno.com/song/e00d406b-9e05-4157-8241-e204c54daac3" target="_blank" rel="noopener">Abrir no Suno ↗</a>
+            </div>
+          </article>
+
+          <article class="track-card reveal" data-track-card="1">
+            <button class="track-pick" type="button" data-track-pick="1" aria-pressed="false">
+              <span class="track-cover">
+                <img src="assets/trilha-peso-existir.jpg" width="600" height="600" alt="Capa da música EL ROSENGO — O Peso de Existir: El Rosengo sentado num telhado à noite, olhando para a lua." loading="lazy">
+                <span class="track-play" aria-hidden="true"></span>
+              </span>
+              <span class="track-body">
+                <span class="track-kicker">Faixa 02 <span aria-hidden="true">·</span> 5:13</span>
+                <span class="track-title">EL ROSENGO — O Peso de Existir</span>
+                <span class="track-genre">Balada pop clássica</span>
+                <span class="track-desc">Piano, cordas e uma pergunta que não sai da cabeça: o que é existir quando ninguém lembra o seu nome?</span>
+              </span>
+            </button>
+            <div class="track-foot">
+              <span class="track-state" data-track-state="1">Tocar faixa</span>
+              <a class="track-suno" href="https://suno.com/song/991d8d9d-8a63-492d-99e0-96586a1b422f" target="_blank" rel="noopener">Abrir no Suno ↗</a>
+            </div>
+          </article>
+
+          <article class="track-card reveal" data-track-card="2">
+            <button class="track-pick" type="button" data-track-pick="2" aria-pressed="false">
+              <span class="track-cover">
+                <img src="assets/trilha-bone-perdido.jpg" width="600" height="600" alt="Capa da música El Rosengo e Acerolito e o Boné Perdido: El Rosengo, um Acerolito e RataBrumga correndo com o boné num beco escuro." loading="lazy">
+                <span class="track-play" aria-hidden="true"></span>
+              </span>
+              <span class="track-body">
+                <span class="track-kicker">Faixa 03 <span aria-hidden="true">·</span> 7:06</span>
+                <span class="track-title">El Rosengo e Acerolito e o Boné Perdido</span>
+                <span class="track-genre">Mariachi cinematográfico</span>
+                <span class="track-desc">A Jornada do Boné Perdido em versão musical: mariachi, coros, orquestra e uma virada final de arrepiar.</span>
+              </span>
+            </button>
+            <div class="track-foot">
+              <span class="track-state" data-track-state="2">Tocar faixa</span>
+              <a class="track-suno" href="https://suno.com/song/4963417d-1804-42e5-ae24-cb1918743405" target="_blank" rel="noopener">Abrir no Suno ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="nota trilha-nota reveal"><strong>Nota do arquivo:</strong> as três faixas são criações de dedwiq (Gustavo) no Suno. O player é o embed oficial do Suno — o som só carrega quando você liga, e dá pra desligar ou trocar de faixa quando quiser.</p>
+      </div>
+    </section>
+
     <!-- ============ RELAÇÕES ============ -->
     <section class="section relacoes" id="relacoes">
       <div class="wrap">
@@ -510,12 +618,34 @@
       <p class="footer-credit">El Rosengo é uma criação de <a href="https://github.com/dedwiq" target="_blank" rel="noopener">dedwiq (Gustavo)</a>, no universo da Confraria do Clubex.</p>
       <p class="footer-small">Arquivo de fã feito com carinho, sem fins comerciais. Se você ouviu um grito ao longe, não foi impressão.</p>
       <div class="footer-links">
+        <a href="#trilha">Rádio do Rosengo ♪</a>
         <a href="https://github.com/dedwiq" target="_blank" rel="noopener">GitHub do criador ↗</a>
         <a href="https://github.com/dedwiq/El-Rosengo" target="_blank" rel="noopener">Código deste site ↗</a>
         <a href="#inicio">Voltar ao topo ↑</a>
       </div>
     </div>
   </footer>
+
+  <!-- Rádio do Rosengo: dock fixo com o player oficial do Suno -->
+  <aside class="radio-dock" id="radioDock" aria-label="Rádio do Rosengo">
+    <span class="dock-disc" aria-hidden="true"><img id="dockCover" src="assets/trilha-quem-e.jpg" width="600" height="600" alt=""></span>
+    <div class="dock-now">
+      <span class="dock-label">Rádio do Rosengo · Suno</span>
+      <strong class="dock-title" id="dockTitle">Quem é El Rosengo Gajo?</strong>
+    </div>
+    <span class="dock-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <div class="dock-controls">
+      <button class="dock-skip" type="button" data-radio-prev aria-label="Faixa anterior">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6 5h2.4v14H6zM20 5v14L9.4 12z"/></svg>
+      </button>
+      <button class="dock-power" type="button" data-radio-toggle data-label-off="Ligar" data-label-on="Desligar" aria-pressed="false" aria-label="Ligar som">
+        <span class="toggle-ico" aria-hidden="true"></span><span class="toggle-label">Ligar</span>
+      </button>
+      <button class="dock-skip" type="button" data-radio-next aria-label="Próxima faixa">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M15.6 5H18v14h-2.4zM4 5l10.6 7L4 19z"/></svg>
+      </button>
+    </div>
+  </aside>
 
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeria ampliada" hidden>
