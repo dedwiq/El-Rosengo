@@ -7,7 +7,7 @@ Site estático em homenagem a **El Rosengo**, criatura rosa do universo da Confr
 ## O que tem no site
 
 - **Quem é** — apresentação, ficha de campo e o famoso grito.
-- **Aparência** — corpo rosa, boné (com as variações artísticas) e silhueta inconfundível; inclui os modelos atuais de El Rosengo no jogo do Passarex (Registro 1367), atualizados nesta versão, com e sem o boné.
+- **Aparência** — corpo rosa, boné (com as variações artísticas) e silhueta inconfundível; inclui os modelos atuais de El Rosengo no jogo do Passarex (Registro 1367), atualizados nesta versão, com e sem o boné, e a versão antiga logo abaixo para comparação.
 - **Matagalé** — moradia, Acerolitos e o que ninguém sabe sobre a origem.
 - **Personalidade** — enigmático, aventureiro, espirituoso, companheiro e fã do Serjão dos Espetos.
 - **O boné dimensional** — o artefato que abre uma dimensão alternativa (com botão interativo).
