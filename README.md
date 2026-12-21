@@ -7,7 +7,7 @@ Site estático em homenagem a **El Rosengo**, criatura rosa do universo da Confr
 ## O que tem no site
 
 - **Quem é** — apresentação, ficha de campo e o famoso grito.
-- **Aparência** — corpo rosa, boné (com as variações artísticas) e silhueta inconfundível.
+- **Aparência** — corpo rosa, boné (com as variações artísticas) e silhueta inconfundível; inclui os modelos novos de sprite, com e sem o boné.
 - **Matagalé** — moradia, Acerolitos e o que ninguém sabe sobre a origem.
 - **Personalidade** — enigmático, aventureiro, espirituoso, companheiro e fã do Serjão dos Espetos.
 - **O boné dimensional** — o artefato que abre uma dimensão alternativa (com botão interativo).
@@ -15,7 +15,7 @@ Site estático em homenagem a **El Rosengo**, criatura rosa do universo da Confr
 - **Rádio do Rosengo** — jukebox com as três músicas oficiais do Suno: ligar/desligar, trocar de faixa, anterior/próxima e dock fixo; o player é o embed oficial do Suno (sem hospedar arquivos de áudio).
 - **Relações** — Acerolito Falho/Regenerado, RataBrumga, Serjão dos Espetos, Confraria do Clubex e Acerolitos.
 - **Mistérios** — as perguntas que seguem sem resposta.
-- **Galeria** — ilustrações e registros visuais com lightbox.
+- **Galeria** — ilustrações e registros visuais com lightbox, incluindo os modelos novos em pixel art.
 
 ## Estrutura
 
