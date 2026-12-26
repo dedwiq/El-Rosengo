@@ -168,7 +168,7 @@
   const bone = document.getElementById('bone');
   const dimMessages = [
     'Dimensão alternativa aberta. El Rosengo recomenda não tirar o boné.',
-    'Você está do outro lado. Tudo parece mais… rosa?',
+    'Você está do outro lado agora. Reparou que tudo ficou mais rosa?',
     'O portal fechou. Ou foi o boné que piscou?'
   ];
   let dimIdx = 0;
@@ -289,7 +289,7 @@
         frame.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
         deckFrame.appendChild(frame);
       }
-      frame.title = 'Player oficial do Suno — ' + t.title;
+      frame.title = 'Player do Suno: ' + t.title;
       if (force || frame.dataset.src !== url) {
         frame.dataset.src = url;
         frame.src = url;
@@ -316,8 +316,8 @@
 
       if (radioStatus) {
         radioStatus.textContent = on
-          ? 'No ar: ' + t.title + ' — player oficial do Suno.'
-          : 'Som desligado — o player oficial do Suno carrega aqui quando você liga.';
+          ? 'No ar: ' + t.title + ', pelo player oficial do Suno.'
+          : 'Som desligado. O player do Suno carrega aqui quando você liga.';
       }
       if (deckCover) deckCover.src = t.cover;
       if (deckLabel) deckLabel.textContent = on ? 'Tocando agora' : 'Faixa selecionada';
@@ -341,7 +341,7 @@
         const pick = card.querySelector('[data-track-pick]');
         if (pick) pick.setAttribute('aria-pressed', String(active));
         const state = card.querySelector('[data-track-state]');
-        if (state) state.textContent = active ? (on ? '♪ Tocando agora' : 'Selecionada') : 'Tocar faixa';
+        if (state) state.textContent = active ? (on ? 'Tocando agora' : 'Selecionada') : 'Tocar faixa';
       });
     };
 
