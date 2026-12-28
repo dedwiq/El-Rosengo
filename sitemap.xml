@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://dedwiq.github.io/El-Rosengo/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/og-rosengo.jpg</image:loc>
+      <image:title>El Rosengo — personagem rosa de Matagalé</image:title>
+      <image:caption>Arte de El Rosengo, personagem da Confraria do Clubex, criado por Gustavo (dedwiq).</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sol.jpg</image:loc>
+      <image:title>El Rosengo sob o sol</image:title>
+      <image:caption>Ilustração de El Rosengo com seu boné dimensional.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-arte.jpg</image:loc>
+      <image:title>Arte de El Rosengo</image:title>
+      <image:caption>Ilustração de corpo inteiro de El Rosengo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sprite-001.png</image:loc>
+      <image:title>Sprite atual de El Rosengo</image:title>
+      <image:caption>Modelo atual de El Rosengo em pixel art no Registro 1367.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sem-bone.png</image:loc>
+      <image:title>El Rosengo sem o boné</image:title>
+      <image:caption>Modelo de El Rosengo sem seu boné dimensional.</image:caption>
+    </image:image>
+  </url>
+</urlset>
