@@ -53,3 +53,10 @@ As três faixas são criações de dedwiq (Gustavo) no Suno e tocam pelo **embed
 **El Rosengo e sua lore original são criações de Gustavo (dedwiq). Todos os direitos reservados.** O site e os materiais originais produzidos por Gustavo para este projeto também são protegidos por direitos autorais. Este repositório não concede licença para copiar, modificar, republicar, redistribuir ou comercializar El Rosengo, sua identidade, sua lore ou os materiais originais do projeto sem autorização prévia e expressa do titular.
 
 Bibliotecas, fontes, serviços, músicas incorporadas de plataformas externas e outros materiais de terceiros permanecem sujeitos aos direitos e às licenças de seus respectivos titulares. Os créditos e avisos específicos desses materiais devem ser respeitados.
+
+
+## SEO e indexação
+
+O site disponibiliza um `robots.txt` que permite o rastreamento público e aponta para o `sitemap.xml`. O sitemap lista a página canônica e imagens principais de El Rosengo para facilitar a descoberta pelos mecanismos de busca. Os metadados, títulos e dados estruturados do HTML descrevem o personagem, o site e seu criador.
+
+A presença nos resultados de pesquisa depende do rastreamento, da indexação e dos sistemas de classificação de cada mecanismo de busca; esses arquivos não garantem uma posição específica.
