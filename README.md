@@ -47,3 +47,9 @@ As três faixas são criações de dedwiq (Gustavo) no Suno e tocam pelo **embed
 - Criação de El Rosengo e da lore: **dedwiq (Gustavo)** — universo da Confraria do Clubex.
 - Site, textos e montagem: **dedwiq (Gustavo)**.
 - Arquivo de fã, sem fins comerciais.
+
+## Direitos autorais
+
+**El Rosengo e sua lore original são criações de Gustavo (dedwiq). Todos os direitos reservados.** O site e os materiais originais produzidos por Gustavo para este projeto também são protegidos por direitos autorais. Este repositório não concede licença para copiar, modificar, republicar, redistribuir ou comercializar El Rosengo, sua identidade, sua lore ou os materiais originais do projeto sem autorização prévia e expressa do titular.
+
+Bibliotecas, fontes, serviços, músicas incorporadas de plataformas externas e outros materiais de terceiros permanecem sujeitos aos direitos e às licenças de seus respectivos titulares. Os créditos e avisos específicos desses materiais devem ser respeitados.
