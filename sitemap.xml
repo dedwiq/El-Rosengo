@@ -10,27 +10,47 @@
     <image:image>
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/og-rosengo.jpg</image:loc>
       <image:title>El Rosengo — personagem rosa de Matagalé</image:title>
-      <image:caption>Arte de El Rosengo, personagem da Confraria do Clubex, criado por Gustavo (dedwiq).</image:caption>
+      <image:caption>Arte principal de El Rosengo, personagem da Confraria do Clubex, criado por Gustavo (dedwiq).</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sol.jpg</image:loc>
-      <image:title>El Rosengo sob o sol</image:title>
-      <image:caption>Ilustração de El Rosengo com seu boné dimensional.</image:caption>
+      <image:title>El Rosengo sob o sol de Matagalé</image:title>
+      <image:caption>Ilustração pixelada de El Rosengo, criatura rosa com boné dourado, sob um sol sorridente.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-arte.jpg</image:loc>
-      <image:title>Arte de El Rosengo</image:title>
-      <image:caption>Ilustração de corpo inteiro de El Rosengo.</image:caption>
+      <image:title>Arte oficial de El Rosengo</image:title>
+      <image:caption>Ilustração de corpo inteiro de El Rosengo, com corpo rosa, boné dourado e calça verde.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-logo.jpg</image:loc>
+      <image:title>El Rosengo com boné azul</image:title>
+      <image:caption>Ilustração de El Rosengo acenando, com boné azul-marinho e o nome El Rosengo ao lado.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/matagale.jpg</image:loc>
+      <image:title>El Rosengo na floresta de Matagalé</image:title>
+      <image:caption>Registro em pixel art de El Rosengo em uma trilha da floresta de Matagalé, na região de Acerolândia.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/portoes-clubex.jpg</image:loc>
+      <image:title>El Rosengo nos Portões do Clubex</image:title>
+      <image:caption>El Rosengo em pixel art nos Portões do Clubex, em uma cena da Jornada do Boné Perdido.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sprite-001.png</image:loc>
-      <image:title>Sprite atual de El Rosengo</image:title>
-      <image:caption>Modelo atual de El Rosengo em pixel art no Registro 1367.</image:caption>
+      <image:title>Modelo atual de El Rosengo no Registro 1367</image:title>
+      <image:caption>Sprite em pixel art de El Rosengo de frente, com boné dourado, corpo rosa, calça verde e sapatos azuis.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sem-bone.png</image:loc>
-      <image:title>El Rosengo sem o boné</image:title>
-      <image:caption>Modelo de El Rosengo sem seu boné dimensional.</image:caption>
+      <image:title>Modelo de El Rosengo sem o boné</image:title>
+      <image:caption>Sprite em pixel art de El Rosengo sem o boné dimensional.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-antigo.png</image:loc>
+      <image:title>Versão antiga de El Rosengo</image:title>
+      <image:caption>Versão antiga de El Rosengo em pixel art, de perfil, com boné laranja e calça verde.</image:caption>
     </image:image>
   </url>
 </urlset>
