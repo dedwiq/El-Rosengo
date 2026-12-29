@@ -1309,3 +1309,130 @@ button { font-family: inherit; }
 .rival-step p{margin:0;font:400 .86rem/1.65 'Outfit',sans-serif;color:var(--muted,#b8a8c8)}
 .rivalry-closing{max-width:760px;margin:1.8rem auto 0;text-align:center;font:italic 600 1.1rem/1.7 'Fraunces',serif;color:#f4d8e3}
 @media(max-width:760px){.bond-profile,.ratabrumga-profile{grid-template-columns:1fr}.bond-art-frame{min-height:250px}.bond-art-frame img{height:270px}.ratabrumga-art-frame{min-height:220px}.rivalry-timeline{grid-template-columns:1fr}.rivalry-banner{gap:.4rem;padding:1rem}.rival-side img{height:135px}.rival-side span{font-size:.7rem}.rival-side small{font-size:.68rem}.rival-vs span{font-size:1.15rem}.serjao-portrait img{height:160px}}
+
+
+/* Revisão visual: modelos fiéis ao código do Registro 1367 */
+.bond-section .sec-head,
+.ratabrumga-section .sec-head { max-width: 860px; }
+.bond-profile,
+.ratabrumga-profile {
+  grid-template-columns: minmax(270px, .82fr) minmax(0, 1.18fr);
+  gap: clamp(1.5rem, 4vw, 3.25rem);
+  align-items: stretch;
+  margin-top: 2rem;
+  padding: clamp(1rem, 2.6vw, 2rem);
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+  box-shadow: 0 18px 45px rgba(0,0,0,.16);
+}
+.bond-art,
+.ratabrumga-art { min-width: 0; width: 100%; }
+.bond-art-frame,
+.ratabrumga-art-frame {
+  width: 100%;
+  min-height: 340px;
+  padding: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 50% 55%, rgba(232,163,74,.16), transparent 68%),
+    linear-gradient(145deg, rgba(12,7,24,.82), rgba(38,20,53,.72));
+}
+.ratabrumga-art-frame {
+  background:
+    radial-gradient(ellipse at 50% 55%, rgba(190,170,180,.19), transparent 68%),
+    linear-gradient(145deg, rgba(12,7,24,.82), rgba(35,29,42,.72));
+}
+.bond-art-frame img {
+  display: block;
+  width: min(100%, 390px);
+  height: 330px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 18px rgba(0,0,0,.4));
+}
+.ratabrumga-art-frame img {
+  display: block;
+  width: min(100%, 440px);
+  height: 250px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 18px rgba(0,0,0,.4));
+}
+.bond-art figcaption,
+.ratabrumga-art figcaption {
+  max-width: 34em;
+  font-size: .78rem;
+  line-height: 1.5;
+}
+.bond-copy,
+.ratabrumga-copy {
+  align-self: center;
+  max-width: 66ch;
+  font-size: clamp(.96rem, 1.15vw, 1.04rem);
+  line-height: 1.78;
+}
+.bond-copy p,
+.ratabrumga-copy p { margin: 0 0 1.1rem; }
+.bond-stamp,
+.ratabrumga-label {
+  display: inline-block;
+  margin: 0 0 1.1rem;
+  padding: .45rem .7rem;
+  border: 1px solid rgba(255,210,122,.3);
+  border-radius: 999px;
+  background: rgba(255,210,122,.08);
+  letter-spacing: .12em;
+}
+.bond-footnote {
+  max-width: 900px;
+  margin: 1.25rem auto 0;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid #e8a34a;
+  background: rgba(255,190,100,.055);
+}
+.rivalry-banner {
+  gap: clamp(.6rem, 2vw, 1.4rem);
+  padding: clamp(1rem, 2.6vw, 2rem);
+}
+.rival-side {
+  min-height: 205px;
+  padding: .8rem;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 18px;
+  background: rgba(8,5,17,.28);
+}
+.rival-side img {
+  max-width: 100%;
+  height: 155px;
+  object-fit: contain;
+}
+.rata-side img { max-width: 280px; }
+@media (max-width: 760px) {
+  .bond-profile,
+  .ratabrumga-profile {
+    grid-template-columns: minmax(0,1fr);
+    gap: 1.25rem;
+    padding: 1rem;
+  }
+  .bond-art,
+  .ratabrumga-art { max-width: 480px; margin-inline: auto; }
+  .bond-art-frame { min-height: 270px; }
+  .bond-art-frame img { height: 270px; }
+  .ratabrumga-art-frame { min-height: 205px; }
+  .ratabrumga-art-frame img { height: 185px; }
+  .bond-copy,
+  .ratabrumga-copy { max-width: none; }
+  .rival-side { min-height: 155px; padding: .55rem .3rem; }
+  .rival-side img { height: 115px; }
+  .rival-side span { font-size: .68rem; }
+  .rival-side small { font-size: .66rem; }
+}
+@media (max-width: 390px) {
+  .bond-profile,
+  .ratabrumga-profile { padding: .75rem; }
+  .bond-art-frame { min-height: 235px; }
+  .bond-art-frame img { height: 235px; }
+  .rivalry-banner { padding: .65rem; }
+  .rival-side img { height: 96px; }
+}
