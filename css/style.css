@@ -1172,3 +1172,102 @@ button { font-family: inherit; }
   .radio-on .eq i, .radio-on .dock-eq i, .radio-on .dock-disc, .radio-on .deck-disc { animation: none !important; }
   .radio-on .eq i, .radio-on .dock-eq i { height: 14px; }
 }
+
+
+/* =========================================================
+   Arquivo próprio de El Larenjo
+   ========================================================= */
+.rel-more {
+  display: inline-block; margin-top: 15px; color: #8a4b0c; font-weight: 700;
+  text-decoration: none; border-bottom: 2px solid #e99b31; padding-bottom: 2px;
+}
+.rel-more:hover { color: #542b08; border-color: currentColor; }
+.larenjo-section {
+  position: relative; overflow: hidden;
+  background: radial-gradient(ellipse at 85% 12%, rgba(255, 184, 76, .14), transparent 36%), #24102f;
+}
+.larenjo-section::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .12;
+  background-image: radial-gradient(#ffd18a 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+.larenjo-section > .wrap { position: relative; z-index: 1; }
+.larenjo-profile {
+  display: grid; grid-template-columns: minmax(220px, .72fr) 1.5fr;
+  gap: clamp(26px, 5vw, 64px); align-items: center; margin: 42px 0 34px;
+}
+.larenjo-main-art { margin: 0; text-align: center; }
+.larenjo-art-frame {
+  display: grid; place-items: center; min-height: 340px; padding: 28px 18px;
+  background: radial-gradient(circle at 50% 38%, #ffe5b4, #f4c16d 72%);
+  border: 3px solid var(--ink); border-radius: 20px; box-shadow: 10px 10px 0 rgba(0,0,0,.35);
+}
+.larenjo-art-frame img {
+  display: block; width: auto; height: 278px; max-width: 100%; object-fit: contain;
+  image-rendering: pixelated; filter: drop-shadow(0 8px 0 rgba(26,11,32,.18));
+}
+.larenjo-main-art figcaption {
+  margin-top: 14px; color: rgba(255,243,218,.7); font-family: var(--font-pixel);
+  font-size: .68rem; line-height: 1.6; letter-spacing: .04em;
+}
+.larenjo-biography {
+  padding: clamp(22px, 3.5vw, 38px); color: var(--ink);
+  background: #fff8ec; border: 3px solid var(--ink); border-radius: 20px;
+  box-shadow: 9px 9px 0 rgba(0,0,0,.35);
+}
+.larenjo-biography p { margin: 0 0 16px; font-size: 1rem; line-height: 1.78; color: #4a2a52; }
+.larenjo-biography p:last-child { margin-bottom: 0; }
+.larenjo-biography .larenjo-intro {
+  margin-bottom: 20px; color: #9a510b; font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2.3vw, 1.8rem); font-weight: 700; line-height: 1.35;
+}
+.larenjo-story-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 26px;
+}
+.larenjo-story-card {
+  padding: 25px 26px; color: var(--ink); background: #fff8ec;
+  border: 3px solid var(--ink); border-radius: 17px; box-shadow: 6px 6px 0 rgba(0,0,0,.28);
+}
+.larenjo-story-index {
+  display: inline-block; margin-bottom: 12px; color: #a45b13; font-family: var(--font-pixel);
+  font-size: .68rem; letter-spacing: .08em; text-transform: uppercase;
+}
+.larenjo-story-card h3, .larenjo-memory h3, .larenjo-finale h3 {
+  margin: 0 0 12px; color: var(--ink); font-family: var(--font-serif);
+  font-size: 1.45rem; line-height: 1.25;
+}
+.larenjo-story-card p, .larenjo-memory p, .larenjo-finale p {
+  margin: 0 0 12px; color: #4a2a52; font-size: .94rem; line-height: 1.7;
+}
+.larenjo-story-card p:last-child, .larenjo-memory p:last-child, .larenjo-finale p:last-child { margin-bottom: 0; }
+.larenjo-memory {
+  display: grid; grid-template-columns: 1.3fr .8fr; gap: 28px; align-items: center;
+  margin-top: 26px; padding: 28px; color: var(--ink); background: #ffe8bc;
+  border: 3px solid var(--ink); border-radius: 18px; box-shadow: 7px 7px 0 rgba(0,0,0,.3);
+}
+.larenjo-memory .kicker, .larenjo-finale .kicker { margin: 0 0 10px; color: #9a510b; }
+.larenjo-memory blockquote {
+  margin: 0; padding: 20px; color: #6f3b08; background: rgba(255,255,255,.52);
+  border-left: 5px solid #e99b31; font-family: var(--font-serif); font-size: 1.35rem;
+  font-weight: 700; font-style: italic; line-height: 1.45;
+}
+.larenjo-finale {
+  margin-top: 26px; padding: 30px clamp(22px,4vw,42px); color: var(--ink);
+  background: #fff8ec; border: 3px solid var(--ink); border-radius: 18px;
+  box-shadow: 7px 7px 0 rgba(0,0,0,.3);
+}
+.larenjo-finale .larenjo-final-line {
+  margin-top: 20px; color: #9a510b; font-family: var(--font-pixel);
+  font-size: clamp(.9rem, 2vw, 1.15rem); font-weight: 700; letter-spacing: .02em;
+}
+@media (max-width: 760px) {
+  .larenjo-profile { grid-template-columns: 1fr; max-width: 650px; margin-inline: auto; }
+  .larenjo-main-art { max-width: 340px; width: 100%; margin-inline: auto; }
+  .larenjo-story-grid { grid-template-columns: 1fr; }
+  .larenjo-memory { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .larenjo-art-frame { min-height: 290px; }
+  .larenjo-art-frame img { height: 238px; }
+  .larenjo-biography, .larenjo-story-card, .larenjo-memory, .larenjo-finale { padding: 20px 18px; }
+}
