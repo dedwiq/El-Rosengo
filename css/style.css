@@ -638,6 +638,21 @@ button { font-family: inherit; }
 .rel-card h3 { margin: 0 0 10px; font-size: 1.08rem; font-weight: 700; line-height: 1.4; color: var(--ink); }
 .rel-card h3 span { color: var(--pink-deep); }
 .rel-card p { margin: 0; font-size: .95rem; line-height: 1.62; color: #4a2a52; }
+.rel-card-larenjo .larenjo-portrait {
+  display: flex; flex-direction: column; align-items: center; gap: 9px;
+  margin: 4px 0 18px; padding: 18px 12px 12px;
+  background: radial-gradient(circle at 50% 35%, #ffe2a1, #fff3da 72%);
+  border: 2px solid rgba(26, 11, 32, .16); border-radius: 14px;
+}
+.rel-card-larenjo .larenjo-portrait img {
+  display: block; width: auto; height: 190px; max-width: 100%;
+  image-rendering: pixelated; object-fit: contain;
+  filter: drop-shadow(0 5px 0 rgba(26, 11, 32, .18));
+}
+.rel-card-larenjo .larenjo-portrait figcaption {
+  font-family: var(--font-serif); font-style: italic; font-size: .84rem;
+  line-height: 1.45; text-align: center; color: #5e3f66;
+}
 
 /* ---------- Mistérios ---------- */
 .misterios {

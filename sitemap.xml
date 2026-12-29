@@ -52,5 +52,10 @@
       <image:title>Versão antiga de El Rosengo</image:title>
       <image:caption>Versão antiga de El Rosengo em pixel art, de perfil, com boné laranja e calça verde.</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/el-larenjo.png</image:loc>
+      <image:title>El Larenjo, primo de El Rosengo</image:title>
+      <image:caption>Modelo pixel art de El Larenjo no jogo do Passarex, com corpo alaranjado, asas claras, chapéu listrado e calça verde.</image:caption>
+    </image:image>
   </url>
 </urlset>
