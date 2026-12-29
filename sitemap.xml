@@ -58,4 +58,15 @@
       <image:caption>El Larenjo, primo de El Rosengo: personagem alaranjado com asas claras e chapéu de festa, apresentado em sua seção de história no arquivo oficial.</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://dedwiq.github.io/El-Rosengo/el-larenjo/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/el-larenjo.png</image:loc>
+      <image:title>El Larenjo — personagem de Registro 1367</image:title>
+      <image:caption>El Larenjo, primo de El Rosengo, em pixel art: personagem alaranjado com asas claras, chapéu de festa listrado e calça verde, do jogo Registro 1367 (Passarex).</image:caption>
+    </image:image>
+  </url>
 </urlset>
