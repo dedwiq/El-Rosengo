@@ -1271,3 +1271,41 @@ button { font-family: inherit; }
   .larenjo-art-frame img { height: 238px; }
   .larenjo-biography, .larenjo-story-card, .larenjo-memory, .larenjo-finale { padding: 20px 18px; }
 }
+
+
+/* ============ SERJÃO, RATABRUMGA E A RIVALIDADE ============ */
+.relation-portrait{margin:1rem 0 .85rem;display:flex;flex-direction:column;align-items:center;gap:.45rem}
+.relation-portrait img{display:block;max-width:100%;object-fit:contain;filter:drop-shadow(0 12px 15px rgba(0,0,0,.25))}
+.relation-portrait figcaption,.bond-art figcaption,.ratabrumga-art figcaption{font:500 .72rem 'Outfit',sans-serif;letter-spacing:.04em;color:var(--muted,#b8a8c8);text-align:center}
+.serjao-portrait img{height:190px;width:auto}
+.ratabrumga-portrait img{height:132px;width:100%;max-width:245px}
+.rel-card-serjao,.rel-card-ratabrumga{overflow:hidden}
+.bond-section,.ratabrumga-section,.rivalry-section{position:relative;overflow:hidden}
+.bond-profile,.ratabrumga-profile{display:grid;grid-template-columns:minmax(230px,.8fr) minmax(0,1.2fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;margin-top:2.2rem}
+.bond-art,.ratabrumga-art{margin:0;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.bond-art-frame,.ratabrumga-art-frame{width:100%;min-height:300px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:radial-gradient(ellipse at 50% 45%,rgba(255,185,91,.18),rgba(255,255,255,.025) 62%,transparent 75%);padding:1.25rem}
+.bond-art-frame img{width:min(100%,330px);height:320px;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(0,0,0,.32))}
+.bond-copy,.ratabrumga-copy{font:400 1rem/1.85 'Outfit',sans-serif;color:var(--text,#eee5f5)}
+.bond-copy p,.ratabrumga-copy p{margin:0 0 1rem}
+.bond-stamp,.ratabrumga-label{font:700 .72rem 'Pixelify Sans',sans-serif;letter-spacing:.16em;color:#ffd27a}
+.bond-quote{margin:1.4rem 0 0!important;padding:1rem 1.2rem;border-left:3px solid #e8a34a;background:rgba(232,163,74,.08);border-radius:0 12px 12px 0;font:italic 600 1.1rem 'Fraunces',serif}
+.bond-quote span{display:block;margin-top:.45rem;font:500 .75rem 'Outfit',sans-serif;color:var(--muted,#b8a8c8)}
+.bond-footnote{margin-top:2rem;padding:1.15rem 1.35rem;border:1px solid rgba(255,190,100,.22);border-radius:14px;background:rgba(255,190,100,.06);font:400 .92rem/1.7 'Outfit',sans-serif}
+.ratabrumga-art-frame{background:radial-gradient(ellipse at 50% 50%,rgba(190,170,180,.2),rgba(255,255,255,.025) 65%,transparent 78%)}
+.ratabrumga-art-frame img{width:min(100%,390px);height:245px;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(0,0,0,.34))}
+.rivalry-banner{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center;margin:2rem 0 2.5rem;padding:clamp(1.2rem,3vw,2.4rem);border:1px solid rgba(255,255,255,.12);border-radius:24px;background:linear-gradient(110deg,rgba(237,117,164,.09),rgba(255,255,255,.025) 48%,rgba(160,150,160,.1))}
+.rival-side{display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:.45rem;text-align:center}
+.rival-side img{height:190px;width:100%;max-width:230px;object-fit:contain;filter:drop-shadow(0 12px 14px rgba(0,0,0,.3))}
+.rata-side img{max-width:260px}
+.rival-side span{font:700 .88rem 'Pixelify Sans',sans-serif;letter-spacing:.08em;color:#f6d9a4}
+.rival-side small{font:400 .8rem 'Outfit',sans-serif;color:var(--muted,#b8a8c8)}
+.rival-vs{display:flex;flex-direction:column;align-items:center;gap:.6rem;color:#ffb8c8}
+.rival-vs span{font:700 1.6rem 'Alfa Slab One',serif}
+.rival-vs i{display:block;width:2px;height:48px;background:linear-gradient(transparent,#d98ba8,transparent)}
+.rivalry-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.rival-step{display:flex;gap:.9rem;padding:1.15rem;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(255,255,255,.035)}
+.rival-step-no{flex:0 0 2.1rem;width:2.1rem;height:2.1rem;display:grid;place-items:center;border-radius:50%;background:rgba(235,135,170,.13);color:#f4a9c2;font:700 .8rem 'Pixelify Sans',sans-serif}
+.rival-step h3{margin:0 0 .45rem;font:600 1rem 'Fraunces',serif;color:#f4d8e3}
+.rival-step p{margin:0;font:400 .86rem/1.65 'Outfit',sans-serif;color:var(--muted,#b8a8c8)}
+.rivalry-closing{max-width:760px;margin:1.8rem auto 0;text-align:center;font:italic 600 1.1rem/1.7 'Fraunces',serif;color:#f4d8e3}
+@media(max-width:760px){.bond-profile,.ratabrumga-profile{grid-template-columns:1fr}.bond-art-frame{min-height:250px}.bond-art-frame img{height:270px}.ratabrumga-art-frame{min-height:220px}.rivalry-timeline{grid-template-columns:1fr}.rivalry-banner{gap:.4rem;padding:1rem}.rival-side img{height:135px}.rival-side span{font-size:.7rem}.rival-side small{font-size:.68rem}.rival-vs span{font-size:1.15rem}.serjao-portrait img{height:160px}}

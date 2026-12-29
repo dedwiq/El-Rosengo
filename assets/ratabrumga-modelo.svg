@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-210 -180 430 250" role="img" aria-labelledby="title desc">
+<title id="title">RataBrumga</title><desc id="desc">Modelo de RataBrumga do Registro 1367: criatura roedora cinza, corpo arredondado, cauda comprida, orelhas e nariz rosados e um olho grande e brilhante.</desc>
+<ellipse cx="-12" cy="50" rx="132" ry="13" fill="#000" opacity=".18"/>
+<path d="M-58 18C-110 28-126-20-96-32" fill="none" stroke="#4e4a4c" stroke-width="16" stroke-linecap="round"/><path d="M-58 18C-110 28-126-20-96-32" fill="none" stroke="#b07a80" stroke-width="6" stroke-linecap="round"/>
+<g stroke="#241726" stroke-width="5" stroke-linecap="round"><path d="M-38 18L-40 48M-18 20L-18 48M18 20L20 48M34 18L38 48" fill="none"/></g>
+<g fill="#4e4a4c" stroke="#241726" stroke-width="5"><ellipse cx="-8" cy="0" rx="66" ry="40"/><ellipse cx="-12" cy="10" rx="42" ry="18" fill="#6e6866" stroke="none"/></g>
+<g fill="#6b5658" stroke="#241726" stroke-width="5"><ellipse cx="18" cy="-54" rx="13" ry="16"/><ellipse cx="31" cy="-54" rx="13" ry="16"/></g>
+<g fill="#b08a8c"><ellipse cx="19" cy="-54" rx="6" ry="10"/><ellipse cx="32" cy="-54" rx="6" ry="10"/></g>
+<ellipse cx="44" cy="-38" rx="30" ry="24" fill="#4e4a4c" stroke="#241726" stroke-width="5"/>
+<path d="M62 -48L92 -34L62 -25Z" fill="#4e4a4c" stroke="#241726" stroke-width="5"/>
+<ellipse cx="94" cy="-34" rx="7" ry="6" fill="#c98a8e" stroke="#241726" stroke-width="3"/>
+<circle cx="52" cy="-44" r="16" fill="#fff" opacity=".2"/>
+<circle cx="52" cy="-44" r="11" fill="#fff" stroke="#241726" stroke-width="3"/>
+<circle cx="55" cy="-43" r="4" fill="#241726"/>
+<path d="M80 -34L102 -42M80 -32L104 -30M80 -30L101 -22" stroke="#cfc7c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M46 -17Q58 -8 70 -17" fill="none" stroke="#241726" stroke-width="3" stroke-linecap="round"/>
+<path d="M-46 -25L-52 -19M-32 -31L-38 -23M-18 -35L-24 -27M-4 -36L-10 -28M10 -35L4 -27" stroke="#3c383b" stroke-width="2.5"/>
+</svg>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>El Rosengo: personagem de Matagalé | Confraria do Clubex</title>
-  <meta name="description" content="Conheça El Rosengo e seu primo El Larenjo, personagens de Matagalé no universo da Confraria do Clubex. Descubra suas histórias, o boné dimensional, a Jornada do Boné Perdido, galeria e músicas.">
+  <meta name="description" content="Conheça El Rosengo, El Larenjo, Serjão dos Espetos e RataBrumga. Descubra a amizade com Serjão, a rivalidade com RataBrumga e a história do boné roubado na Jornada do Boné Perdido.">
   <meta name="author" content="Gustavo (dedwiq)">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="googlebot" content="index, follow, max-image-preview:large">
@@ -18,7 +18,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="El Rosengo">
   <meta property="og:title" content="El Rosengo: personagem de Matagalé | Confraria do Clubex">
-  <meta property="og:description" content="Conheça El Rosengo e seu primo El Larenjo, personagens de Matagalé no universo da Confraria do Clubex. Veja suas histórias, o boné dimensional, a galeria e as músicas.">
+  <meta property="og:description" content="Conheça El Rosengo, Serjão dos Espetos e RataBrumga: a amizade, a rivalidade e a história do boné roubado em Registro 1367.">
   <meta property="og:url" content="https://dedwiq.github.io/El-Rosengo/">
   <meta property="og:image" content="https://dedwiq.github.io/El-Rosengo/assets/og-rosengo.jpg">
   <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
   <meta property="og:image:alt" content="Arte pixelada de El Rosengo, a criatura rosa de boné dourado, sob um sol sorridente.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="El Rosengo: personagem de Matagalé | Confraria do Clubex">
-  <meta name="twitter:description" content="Conheça El Rosengo, personagem rosa de Matagalé no universo da Confraria do Clubex. História, galeria, boné dimensional e músicas.">
+  <meta name="twitter:description" content="A história de El Rosengo, seu ídolo Serjão dos Espetos e sua rival RataBrumga, responsável pelo roubo do boné.">
   <meta name="twitter:image" content="https://dedwiq.github.io/El-Rosengo/assets/og-rosengo.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -103,6 +103,24 @@
         "subjectOf": "https://dedwiq.github.io/El-Rosengo/el-larenjo/"
       },
       {
+        "@type": "Thing",
+        "@id": "https://dedwiq.github.io/El-Rosengo/#serjao",
+        "name": "Serjão dos Espetos",
+        "alternateName": ["Serjão", "Serjao dos Espetos"],
+        "description": "Churrasqueiro de Acerolândia e ídolo de El Rosengo. Seu desaparecimento dá início à missão de resgate em Registro 1367.",
+        "image": {"@type":"ImageObject","contentUrl":"https://dedwiq.github.io/El-Rosengo/assets/serjao-modelo.svg","caption":"Modelo de Serjão dos Espetos ao lado de sua churrasqueira no jogo Registro 1367."},
+        "isPartOf": {"@type":"CreativeWork","name":"Confraria do Clubex"}
+      },
+      {
+        "@type": "Thing",
+        "@id": "https://dedwiq.github.io/El-Rosengo/#ratabrumga",
+        "name": "RataBrumga",
+        "alternateName": ["Ratabrumga", "Rata Brumga"],
+        "description": "Rival de El Rosengo no universo de Registro 1367. Roubou o boné dimensional de Rosengo, dando origem à Jornada do Boné Perdido.",
+        "image": {"@type":"ImageObject","contentUrl":"https://dedwiq.github.io/El-Rosengo/assets/ratabrumga-modelo.svg","caption":"Modelo de RataBrumga, criatura roedora cinza do jogo Registro 1367."},
+        "isPartOf": {"@type":"CreativeWork","name":"Confraria do Clubex"}
+      },
+      {
         "@type": "Person",
         "@id": "https://dedwiq.github.io/El-Rosengo/#creator",
         "name": "Gustavo (dedwiq)",
@@ -131,6 +149,9 @@
       <a href="#trilha">Rádio</a>
       <a href="#relacoes">Relações</a>
       <a href="#larenjo">El Larenjo</a>
+      <a href="#serjao">Serjão</a>
+      <a href="#ratabrumga">RataBrumga</a>
+      <a href="#rivalidade">O boné roubado</a>
       <a href="#misterios">Mistérios</a>
       <a href="#galeria">Galeria</a>
     </nav>
@@ -590,15 +611,19 @@
             <h3>Acerolito Falho <span aria-hidden="true">→</span> Acerolito Regenerado</h3>
             <p>O parceiro de aventura. Entrou na jornada marcado pelos próprios erros e saiu perdoado pela Confraria, regenerado e, acima de tudo, amigo.</p>
           </article>
-          <article class="rel-card reveal" style="--rel: var(--red)">
-            <div class="rel-top"><span class="rel-badge" aria-hidden="true">RB</span><span class="rel-tag">Antagonista</span></div>
+          <article class="rel-card rel-card-ratabrumga reveal" style="--rel: var(--red)">
+            <div class="rel-top"><span class="rel-badge" aria-hidden="true">RB</span><span class="rel-tag">Rival</span></div>
             <h3>RataBrumga</h3>
-            <p>A vilã da história. Índole questionável e mão leve: foi ela quem levou o boné de El Rosengo e obrigou a criatura rosa a sair em perseguição.</p>
+            <figure class="relation-portrait ratabrumga-portrait"><img src="assets/ratabrumga-modelo.svg" width="230" height="150" alt="Modelo de RataBrumga, criatura roedora cinza com cauda comprida, orelhas rosadas e olho grande, do jogo Registro 1367." loading="lazy"><figcaption>Modelo de RataBrumga no jogo.</figcaption></figure>
+            <p>A rival de El Rosengo. Roubou o boné dimensional e colocou a jornada em movimento. O fliperama da casa registra a disputa e a recuperação do objeto.</p>
+            <a class="rel-more" href="#rivalidade">Ver a rivalidade ↓</a>
           </article>
-          <article class="rel-card reveal" style="--rel: var(--gold)">
-            <div class="rel-top"><span class="rel-badge" aria-hidden="true">SE</span><span class="rel-tag">Ídolo</span></div>
+          <article class="rel-card rel-card-serjao reveal" style="--rel: var(--gold)">
+            <div class="rel-top"><span class="rel-badge" aria-hidden="true">SE</span><span class="rel-tag">Ídolo e amigo</span></div>
             <h3>Serjão dos Espetos</h3>
-            <p>O dono da churrasqueira. El Rosengo admira Serjão e os espetinhos dele. Talvez seja a única coisa que ele elogia sem gritar o próprio nome.</p>
+            <figure class="relation-portrait serjao-portrait"><img src="assets/serjao-modelo.svg" width="230" height="260" alt="Modelo de Serjão dos Espetos com avental verde, roupa clara, chapéu escuro e churrasqueira, do jogo Registro 1367." loading="lazy"><figcaption>Modelo de Serjão dos Espetos no jogo.</figcaption></figure>
+            <p>O churrasqueiro que El Rosengo admira desde o primeiro espeto. A amizade dos dois é tão importante que o resgate de Serjão se torna o centro da jornada.</p>
+            <a class="rel-more" href="#serjao">Conhecer a importância de Serjão ↓</a>
           </article>
           <article class="rel-card reveal" style="--rel: var(--pink)">
             <div class="rel-top"><span class="rel-badge" aria-hidden="true">CC</span><span class="rel-tag">Vínculo</span></div>
@@ -691,6 +716,82 @@
           <p class="larenjo-final-line">¡EL LARENJO! A festa é aqui. Você é o primeiro convidado.</p>
           <p><a class="rel-more" href="el-larenjo/">Abrir o arquivo individual de El Larenjo ↗</a></p>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ SERJÃO DOS ESPETOS ============ -->
+    <section class="section bond-section" id="serjao" aria-labelledby="serjao-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">A amizade mais importante de Acerolândia</p>
+          <h2 class="sec-title" id="serjao-title">Serjão dos Espetos: <em>o ídolo do Rosengo.</em></h2>
+          <p class="sec-lead">Para El Rosengo, Serjão é muito mais que o homem da churrasqueira. É alguém cuja ausência muda completamente o rumo da aventura.</p>
+        </header>
+        <div class="bond-profile">
+          <figure class="bond-art reveal">
+            <div class="bond-art-frame serjao-frame"><img src="assets/serjao-modelo.svg" width="300" height="340" alt="Serjão dos Espetos em seu modelo do Registro 1367, ao lado da churrasqueira, com roupa clara, avental verde e chapéu escuro." loading="lazy"></div>
+            <figcaption>Serjão dos Espetos · modelo do Registro 1367</figcaption>
+          </figure>
+          <div class="bond-copy reveal">
+            <p class="bond-stamp">ÍDOLO Nº 1 · ACEROLÂNDIA</p>
+            <p>Rosengo é fã de Serjão desde o primeiro espeto. Na casa dele existe um troféu de <strong>“Fã nº 1 do Serjão”</strong>, criado e vencido pelo próprio Rosengo, além de uma coleção organizada de 67 palitos de espeto. Um deles fica reservado para o próximo encontro.</p>
+            <p>Serjão também faz parte das lembranças que Rosengo guarda com carinho. Há um porta-retrato esperando por uma foto dos dois e, depois do resgate, El Larenjo registra o momento: Rosengo e Serjão juntos, comendo espetinho.</p>
+            <p>Quando Passarex leva o churrasqueiro, Rosengo fica três noites sem seu ídolo. A missão de resgate passa a ser pessoal. Ao reencontrá-lo, Rosengo demonstra o quanto sentiu sua falta; Serjão, por sua vez, agradece dando a ele espetinhos infinitos.</p>
+            <p class="bond-quote">“O Serjão não é um churrasqueiro. É O churrasqueiro.” <span>— El Rosengo</span></p>
+          </div>
+        </div>
+        <div class="bond-footnote"><strong>Por que ele importa:</strong> Serjão é o motivo emocional que faz Rosengo confiar no jogador e seguir em frente. A volta dele representa o reencontro com uma parte essencial da rotina de Acerolândia.</div>
+      </div>
+    </section>
+
+    <!-- ============ RATABRUMGA ============ -->
+    <section class="section ratabrumga-section" id="ratabrumga" aria-labelledby="ratabrumga-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Rivalidade · Matagalé e Acerolândia</p>
+          <h2 class="sec-title" id="ratabrumga-title">RataBrumga: <em>a rival de El Rosengo.</em></h2>
+          <p class="sec-lead">Uma criatura roedora que entrou para a história de Rosengo depois de levar justamente o objeto que ele mais protege.</p>
+        </header>
+        <div class="ratabrumga-profile">
+          <figure class="ratabrumga-art reveal">
+            <div class="ratabrumga-art-frame"><img src="assets/ratabrumga-modelo.svg" width="360" height="220" alt="Modelo de RataBrumga do Registro 1367: criatura roedora cinza, corpo arredondado, cauda comprida, orelhas rosadas e olho grande e brilhante." loading="lazy"></div>
+            <figcaption>RataBrumga · modelo de personagem do Registro 1367</figcaption>
+          </figure>
+          <div class="ratabrumga-copy reveal">
+            <p class="ratabrumga-label">INIMIGA DECLARADA DE EL ROSENGO</p>
+            <p>RataBrumga é uma das figuras que mais diretamente entram em conflito com El Rosengo. A rivalidade dos dois ficou marcada pelo roubo do boné dimensional — um objeto que Rosengo trata com extremo cuidado e que não costuma emprestar.</p>
+            <p>O roubo dá origem à <strong>Jornada do Boné Perdido</strong>: Rosengo precisa sair de seu canto e ir atrás do que foi levado. A disputa não fica só na lembrança dos personagens. Na casa dele, o fliperama “Pega a Ratabrumga” registra a rivalidade, com El Rosengo no primeiro lugar e El Larenjo bem atrás.</p>
+            <p>Depois que o boné é recuperado, um adesivo no fliperama resume o acontecimento: “Aqui a Ratabrumga roubou o boné. Aqui a gente pegou de volta.” A frase virou quase um registro oficial da vitória de Rosengo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ A RIVALIDADE E O BONÉ ============ -->
+    <section class="section rivalry-section" id="rivalidade" aria-labelledby="rivalidade-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">O caso do boné dimensional</p>
+          <h2 class="sec-title" id="rivalidade-title">A rivalidade que começou <em>com um roubo.</em></h2>
+          <p class="sec-lead">O boné é o centro da disputa entre El Rosengo e RataBrumga. A jornada inteira carrega as marcas desse conflito.</p>
+        </header>
+        <div class="rivalry-banner reveal">
+          <div class="rival-side rosengo-side">
+            <img src="assets/rosengo-sprite.png" alt="El Rosengo com seu boné dimensional" loading="lazy">
+            <span>EL ROSENGO</span><small>O dono do boné</small>
+          </div>
+          <div class="rival-vs" aria-hidden="true"><span>VS</span><i></i></div>
+          <div class="rival-side rata-side">
+            <img src="assets/ratabrumga-modelo.svg" alt="RataBrumga, rival de El Rosengo" loading="lazy">
+            <span>RATABRUMGA</span><small>A responsável pelo roubo</small>
+          </div>
+        </div>
+        <div class="rivalry-timeline">
+          <article class="rival-step reveal"><span class="rival-step-no">01</span><div><h3>O boné desaparece</h3><p>RataBrumga rouba o boné dimensional de El Rosengo. Para ele, aquilo é uma afronta pessoal: o boné é parte central de sua identidade e também permite atravessar dimensões.</p></div></article>
+          <article class="rival-step reveal"><span class="rival-step-no">02</span><div><h3>Começa a Jornada do Boné Perdido</h3><p>Rosengo precisa deixar seu esconderijo e partir atrás do objeto. O jogador acompanha essa busca e descobre que o boné tem uma função muito maior do que aparenta.</p></div></article>
+          <article class="rival-step reveal"><span class="rival-step-no">03</span><div><h3>O registro da vitória</h3><p>Na casa de Rosengo, o fliperama “Pega a Ratabrumga” guarda o recorde de 67.000 pontos do próprio Rosengo. O adesivo na lateral confirma que o boné foi recuperado.</p></div></article>
+        </div>
+        <p class="rivalry-closing">A disputa com RataBrumga explica por que Rosengo protege tanto o boné. E, mesmo depois de recuperá-lo, a história dos dois continua registrada em Acerolândia.</p>
       </div>
     </section>
 
