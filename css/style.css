@@ -1436,3 +1436,6 @@ button { font-family: inherit; }
   .rivalry-banner { padding: .65rem; }
   .rival-side img { height: 96px; }
 }
+
+/* Modelo principal de El Rosengo */
+.hero-art .hero-sprite { position: relative; left: auto; bottom: auto; width: auto; height: clamp(260px, 36vw, 460px); max-width: 85%; object-fit: contain; }
