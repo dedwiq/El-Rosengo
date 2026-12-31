@@ -4,18 +4,13 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dedwiq.github.io/El-Rosengo/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/og-rosengo.jpg</image:loc>
-      <image:title>El Rosengo — personagem rosa de Matagalé</image:title>
-      <image:caption>Arte principal de El Rosengo, personagem da Confraria do Clubex, criado por Gustavo (dedwiq).</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sol.jpg</image:loc>
-      <image:title>El Rosengo sob o sol de Matagalé</image:title>
-      <image:caption>Ilustração pixelada de El Rosengo, criatura rosa com boné dourado, sob um sol sorridente.</image:caption>
+      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sprite-001.png</image:loc>
+      <image:title>Modelo atual de El Rosengo no Registro 1367</image:title>
+      <image:caption>Sprite em pixel art de El Rosengo de frente, com boné dourado, corpo rosa, calça verde e sapatos azuis.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-arte.jpg</image:loc>
@@ -36,11 +31,6 @@
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/portoes-clubex.jpg</image:loc>
       <image:title>El Rosengo nos Portões do Clubex</image:title>
       <image:caption>El Rosengo em pixel art nos Portões do Clubex, em uma cena da Jornada do Boné Perdido.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sprite-001.png</image:loc>
-      <image:title>Modelo atual de El Rosengo no Registro 1367</image:title>
-      <image:caption>Sprite em pixel art de El Rosengo de frente, com boné dourado, corpo rosa, calça verde e sapatos azuis.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dedwiq.github.io/El-Rosengo/assets/rosengo-sem-bone.png</image:loc>
