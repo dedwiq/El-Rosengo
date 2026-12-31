@@ -2,7 +2,7 @@
 
 Site estático em homenagem a **El Rosengo**, criatura rosa do universo da Confraria do Clubex: boné dimensional, coração aventureiro e um grito que responde tudo — **¡EL ROSENGO!**
 
-> Criado por **dedwiq (Gustavo)** · https://github.com/dedwiq
+> Criado por **Gustavo Mauricio (Dedwiq)** · https://github.com/dedwiq
 
 ## O que tem no site
 
@@ -36,7 +36,7 @@ https://dedwiq.github.io/El-Rosengo/
 
 ## Rádio do Rosengo
 
-As três faixas são criações de dedwiq (Gustavo) no Suno e tocam pelo **embed oficial** (`https://suno.com/embed/<id>`). Nenhum arquivo de áudio é hospedado neste repositório — o som só é carregado quando o visitante liga o rádio, e os controles de play/pause e progresso ficam no player do Suno.
+As três faixas são criações de Gustavo Mauricio (Dedwiq) no Suno e tocam pelo **embed oficial** (`https://suno.com/embed/<id>`). Nenhum arquivo de áudio é hospedado neste repositório — o som só é carregado quando o visitante liga o rádio, e os controles de play/pause e progresso ficam no player do Suno.
 
 1. [Quem é El Rosengo Gajo?](https://suno.com/song/e00d406b-9e05-4157-8241-e204c54daac3) — ranchera folk mexicana (4:35)
 2. [EL ROSENGO — O Peso de Existir](https://suno.com/song/991d8d9d-8a63-492d-99e0-96586a1b422f) — balada pop clássica (5:13)
@@ -44,13 +44,13 @@ As três faixas são criações de dedwiq (Gustavo) no Suno e tocam pelo **embed
 
 ## Créditos
 
-- Criação de El Rosengo e da lore: **dedwiq (Gustavo)** — universo da Confraria do Clubex.
-- Site, textos e montagem: **dedwiq (Gustavo)**.
+- Criação de El Rosengo e da lore: **Gustavo Mauricio (Dedwiq)** — universo da Confraria do Clubex.
+- Site, textos e montagem: **Gustavo Mauricio (Dedwiq)**.
 - Arquivo de fã, sem fins comerciais.
 
 ## Direitos autorais
 
-**El Rosengo e sua lore original são criações de Gustavo (dedwiq). Todos os direitos reservados.** O site e os materiais originais produzidos por Gustavo para este projeto também são protegidos por direitos autorais. Este repositório não concede licença para copiar, modificar, republicar, redistribuir ou comercializar El Rosengo, sua identidade, sua lore ou os materiais originais do projeto sem autorização prévia e expressa do titular.
+**© 2026 Gustavo Mauricio (Dedwiq). Todos os direitos reservados.** El Rosengo e sua lore original são criações de Gustavo Mauricio (Dedwiq). O site e os materiais originais produzidos por Gustavo para este projeto também são protegidos por direitos autorais. Este repositório não concede licença para copiar, modificar, republicar, redistribuir ou comercializar El Rosengo, sua identidade, sua lore ou os materiais originais do projeto sem autorização prévia e expressa do titular.
 
 Bibliotecas, fontes, serviços, músicas incorporadas de plataformas externas e outros materiais de terceiros permanecem sujeitos aos direitos e às licenças de seus respectivos titulares. Os créditos e avisos específicos desses materiais devem ser respeitados.
 
