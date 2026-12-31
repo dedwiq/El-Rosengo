@@ -69,4 +69,9 @@
       <image:caption>El Larenjo, primo de El Rosengo, em pixel art: personagem alaranjado com asas claras, chapéu de festa listrado e calça verde, do jogo Registro 1367 (Passarex).</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://dedwiq.github.io/El-Rosengo/ratabrumga/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://dedwiq.github.io/El-Rosengo/assets/ratabrumga-modelo.svg</image:loc></image:image>
+  </url>
 </urlset>
